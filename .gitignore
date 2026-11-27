@@ -1,0 +1,16 @@
+build/
+sdk/
+__pycache__/
+reports/preview/
+reports/preview2/
+reports/preview3/
+checks/*.dll
+checks/*.lib
+checks/*.exp
+checks/*.elf
+Исходные материалы/
+Разбор/
+Статус.txt
+README.txt
+tm_wave.json
+*.docx

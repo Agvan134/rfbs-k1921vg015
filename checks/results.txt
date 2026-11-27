@@ -1,0 +1,28 @@
+PASS packed arrays preserve all 208 CLK/DIO states
+PASS ACK DIO released at state 28
+PASS ACK DIO released at state 61
+PASS ACK DIO released at state 88
+PASS ACK DIO released at state 115
+PASS ACK DIO released at state 142
+PASS ACK DIO released at state 169
+PASS ACK DIO released at state 202
+PASS decoded commands: 40 / C0 06 5B 4F 66 / 8A
+PASS lab2 32 paired bits and complementary channels
+PASS static angle 0
+PASS static angle 30
+PASS static angle 45
+PASS static angle 60
+PASS static angle 90
+PASS static angle 120
+PASS static angle 180
+PASS zero vector rejected
+PASS NaN vector rejected
+PASS EMA reduces synthetic stationary angle RMSE
+{
+  "raw_rmse_deg": 1.1499825355026905,
+  "filtered_rmse_deg": 0.2327317894167037,
+  "sample_hz": 100,
+  "alpha": 0.1,
+  "seed": 241,
+  "scope": "Python mathematical/protocol model; no execution of ELF, no hardware measurements"
+}

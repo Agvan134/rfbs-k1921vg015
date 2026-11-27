@@ -1,0 +1,19 @@
+sdk\platform\Device\K1921VG015\source\sys_init.c: In function 'plf_init_generic':
+sdk\platform\Device\K1921VG015\source\sys_init.c:60:61: warning: array subscript 'uint32_t {aka long unsigned int}[0]' is partly outside array bounds of 'uint8_t[1]' {aka 'unsigned char[1]'} [-Warray-bounds=]
+   60 |         ((void (*)())((uint32_t*)&__init_array_target_start)[i])();
+      |                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+sdk\platform\Device\K1921VG015\source\sys_init.c:21:16: note: object '__init_array_target_start' of size 1
+   21 | extern uint8_t __init_array_target_start;
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~
+   text	   data	    bss	    dec	    hex	filename
+   3402	    256	   2064	   5722	   165a	build/lab2.elf
+BUILT lab2
+   text	   data	    bss	    dec	    hex	filename
+   3680	    256	   2068	   6004	   1774	build/lab3.elf
+BUILT lab3
+   text	   data	    bss	    dec	    hex	filename
+   3624	    256	   2064	   5944	   1738	build/lab3_preview.elf
+BUILT lab3_preview
+   text	   data	    bss	    dec	    hex	filename
+   6647	    548	   2388	   9583	   256f	build/course.elf
+BUILT course

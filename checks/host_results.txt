@@ -1,0 +1,36 @@
+PASS C static angle 0
+PASS C static angle 30
+PASS C static angle 45
+PASS C static angle 60
+PASS C static angle 90
+PASS C static angle 120
+PASS C static angle 180
+PASS C reject zero
+PASS C reject nan
+PASS C reject inf
+PASS C reject alpha zero
+PASS C reject alpha negative
+PASS C reject alpha >1
+PASS C reject alpha nan
+PASS C EMA one-step response
+PASS C alpha=1 no smoothing
+PASS C MPU initialization register order
+PASS C MPU propagates failed bus operation 1
+PASS C MPU propagates failed bus operation 2
+PASS C MPU propagates failed bus operation 3
+PASS C MPU propagates failed bus operation 4
+PASS C MPU propagates failed bus operation 5
+PASS C MPU propagates failed bus operation 6
+PASS C MPU propagates failed bus operation 7
+PASS C MPU propagates failed bus operation 8
+PASS C MPU propagates failed bus operation 9
+PASS C MPU rejects wrong WHO_AM_I
+PASS C accelerometer burst order and signed scaling
+PASS C read failure preserves output
+PASS C signed boundary 0x0
+PASS C signed boundary 0x7fff
+PASS C signed boundary 0x8000
+PASS C signed boundary 0xffff
+PASS C sequence rejects empty input
+PASS C sequence initializes
+PASS C sequence MSB-first byte transitions and wrap

@@ -1,0 +1,8 @@
+{
+  "raw_rmse_deg": 1.1499825355026905,
+  "filtered_rmse_deg": 0.2327317894167037,
+  "sample_hz": 100,
+  "alpha": 0.1,
+  "seed": 241,
+  "scope": "Python mathematical/protocol model; no execution of ELF, no hardware measurements"
+}
